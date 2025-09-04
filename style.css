@@ -1,0 +1,68 @@
+  body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: #000000de;
+  color: #dedcdcf3;
+  height: 100px;
+ margin-left: 41%;
+ margin-top: 17%;
+}
+
+   h1 {
+  font-size: 41px;
+  margin-bottom: 17px;
+  letter-spacing: 1px;
+}
+.buton {
+  margin-left: -53px;
+ 
+}
+  .controls {
+  display: flex;;
+}
+     button {
+  padding: 10px 17px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0 10px;
+  
+  font-size: 20px;
+  margin-left: -1px;
+  font-weight: bold;
+  
+  transition: 0.3s ease-in;
+}
+ 
+
+button:nth-child(1) {
+  background: #363c41;
+}
+button:nth-child(1):hover {
+  border: 2px solid #c5c5c5;
+  background: #363c41
+    border: 2px solid #5bff32;
+  cursor: pointer;
+}
+
+
+button:nth-child(2) {
+  background: #f0ad4e;
+}
+button:nth-child(2):hover {
+  background: #d48a28;
+  border: 2px solid #ffc363;
+    box-shadow: 0 0 12px #444;
+
+  cursor: pointer;
+}
+
+
+button:nth-child(3) {
+  background: #d9534f;
+}
+button:nth-child(3):hover {
+  background: #c9302c;
+  border: 2px solid #fc170f;
+  
+  cursor: pointer;
+}
